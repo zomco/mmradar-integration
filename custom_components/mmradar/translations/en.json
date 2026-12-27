@@ -143,11 +143,11 @@
       "fields": {
         "motion_max_cm": {
           "name": "Max motion range",
-          "description": "In centimetres, up to 600."
+          "description": "30–600 cm on LD2411S, 0–600 cm on LD2410B/C."
         },
         "still_max_cm": {
           "name": "Max micro-motion range",
-          "description": "In centimetres, up to 350."
+          "description": "30–350 cm on LD2411S, 0–600 cm on LD2410B/C."
         },
         "absence_delay_s": {
           "name": "Absence delay",

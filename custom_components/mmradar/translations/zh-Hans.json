@@ -143,11 +143,11 @@
       "fields": {
         "motion_max_cm": {
           "name": "最远运动范围",
-          "description": "单位 cm，最大 600。"
+          "description": "LD2411S 支持 30–600 cm，LD2410B/C 支持 0–600 cm。"
         },
         "still_max_cm": {
           "name": "最远微动范围",
-          "description": "单位 cm，最大 350。"
+          "description": "LD2411S 支持 30–350 cm，LD2410B/C 支持 0–600 cm。"
         },
         "absence_delay_s": {
           "name": "无人等待时间",
