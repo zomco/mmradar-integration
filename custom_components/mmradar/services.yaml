@@ -47,11 +47,11 @@ set_radar:
     motion_max_cm:
       required: false
       selector:
-        number: { min: 30, max: 600, unit_of_measurement: cm }
+        number: { min: 0, max: 600, unit_of_measurement: cm }
     still_max_cm:
       required: false
       selector:
-        number: { min: 30, max: 350, unit_of_measurement: cm }
+        number: { min: 0, max: 600, unit_of_measurement: cm }
     absence_delay_s:
       required: false
       selector:

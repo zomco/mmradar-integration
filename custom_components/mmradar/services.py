@@ -47,14 +47,13 @@ SCHEMAS = {
             vol.Optional("max_cm"): vol.All(vol.Coerce(int), vol.Range(min=30, max=600)),
         }
     ),
-    # 雷达内部参数。上限用的是厂商标称的**可信范围**（运动 600 / 微动 350），
-    # 不是协议上限（717 / 425）—— 超出可信范围数据不准，
-    # 让用户配一个不准的值没有意义。
+    # 服务对所有设备共用，取 LD2411S 和 LD2410B/C 的范围并集。
+    # 具体型号的限制和距离门换算由设备处理。
     SERVICE_SET_RADAR: vol.Schema(
         {
             **_DEVICE_SCHEMA,
-            vol.Optional("motion_max_cm"): vol.All(vol.Coerce(int), vol.Range(min=30, max=600)),
-            vol.Optional("still_max_cm"): vol.All(vol.Coerce(int), vol.Range(min=30, max=350)),
+            vol.Optional("motion_max_cm"): vol.All(vol.Coerce(int), vol.Range(min=0, max=600)),
+            vol.Optional("still_max_cm"): vol.All(vol.Coerce(int), vol.Range(min=0, max=600)),
             vol.Optional("absence_delay_s"): vol.All(vol.Coerce(int), vol.Range(min=0, max=6553)),
         }
     ),
